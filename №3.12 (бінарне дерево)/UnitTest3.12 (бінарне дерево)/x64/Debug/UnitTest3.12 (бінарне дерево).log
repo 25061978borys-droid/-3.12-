@@ -1,0 +1,5 @@
+﻿  pch.cpp
+  UnitTest3.12 (бінарне дерево).cpp
+     Creating library D:\ПКР (командна робота)\№3.12 (бінарне дерево)\№3.12 (бінарне дерево)\x64\Debug\UnitTest3.12 (бінарне дерево).lib and object D:\ПКР (командна робота)\№3.12 (бінарне дерево)\№3.12 (бінарне дерево)\x64\Debug\UnitTest3.12 (бінарне дерево).exp
+LINK : warning LNK4232: name UnitTest3.12 (бінарне дерево).dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  UnitTest3.12 (бінарне дерево).vcxproj -> D:\ПКР (командна робота)\№3.12 (бінарне дерево)\№3.12 (бінарне дерево)\x64\Debug\UnitTest3.12 (бінарне дерево).dll
